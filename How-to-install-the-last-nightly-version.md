@@ -14,4 +14,4 @@ Follow these steps if you want to download and install the last nightly build of
       - a dmg when OS is macOS
       - an exe installer when OS is Windows  
 
-5. A zip archive will be downlaoded. Unzip the archive and you can now run the nightly build of MeshLab!
+5. A zip archive will be downlaoded (note that you should be logged into github to start the download).  Unzip the archive and you can now run the nightly build of MeshLab! 
